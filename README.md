@@ -118,10 +118,6 @@ class Gaurang:
 
 ---
 
-## 🐍 Contribution Snake
-
-
----
 
 <div align="center">
 
