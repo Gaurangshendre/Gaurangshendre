@@ -67,7 +67,9 @@ class Gaurang:
 <img src="https://skillicons.dev/icons?i=mongodb,mysql,supabase,aws,docker&theme=dark" alt="db-cloud"/>
 
 ### Data Science & ML
-<img src="https://skillicons.dev/icons?i=numpy,pandas,sklearn,matplotlib,scipy&theme=dark" alt="ml"/>
+<img src="https://skillicons.dev/icons?i=numpy,pandas,sklearn,matplotlib,scipy,pytorch,tensorflow&theme=dark" alt="ml"/>
+<br/>
+<img src="https://img.shields.io/badge/Keras-D00000?style=for-the-badge&logo=keras&logoColor=white" alt="Keras"/>
 
 ### Tools & DevOps
 <img src="https://skillicons.dev/icons?i=git,github,githubactions,figma,anaconda&theme=dark" alt="tools"/>
@@ -126,36 +128,3 @@ class Gaurang:
 <img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=6,11,20&height=120&section=footer" width="100%" alt="footer"/>
 
 </div>
-
-<!--
-==================== SNAKE ANIMATION SETUP ====================
-1. Your profile repo must be named exactly: Gaurangshendre/Gaurangshendre
-2. Create the file: .github/workflows/snake.yml  with:
-
-name: Generate Snake
-on:
-  schedule:
-    - cron: "0 0 * * *"
-  workflow_dispatch:
-  push:
-    branches: [main]
-permissions:
-  contents: write
-jobs:
-  generate:
-    runs-on: ubuntu-latest
-    steps:
-      - uses: Platane/snk/svg-only@v3
-        with:
-          github_user_name: ${{ github.repository_owner }}
-          outputs: |
-            dist/github-contribution-grid-snake-dark.svg?palette=github-dark
-      - uses: crazy-max/ghaction-github-pages@v3.1.0
-        with:
-          target_branch: output
-          build_dir: dist
-        env:
-          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
-
-3. Run the workflow once from the Actions tab; the snake image will then appear.
--->
