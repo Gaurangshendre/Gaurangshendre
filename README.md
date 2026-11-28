@@ -120,12 +120,6 @@ class Gaurang:
 
 ## 🐍 Contribution Snake
 
-<div align="center">
-
-<!-- Requires the workflow described at the bottom of this file -->
-<img src="https://raw.githubusercontent.com/Gaurangshendre/Gaurangshendre/output/github-contribution-grid-snake-dark.svg" alt="snake animation"/>
-
-</div>
 
 ---
 
