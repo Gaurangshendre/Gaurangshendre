@@ -98,7 +98,7 @@ class Gaurang:
 
 <br/><br/>
 
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=Gaurangshendre&theme=tokyo-night&hide_border=true&area=true" width="95%" alt="activity graph"/>
+<img src="https://github-readme-activity-graph.vercel.app/graph?username=Gaurangshendre&theme=tokyo-night&hide_border=true&area=true" width="95%" />
 
 </div>
 
