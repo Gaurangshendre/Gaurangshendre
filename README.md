@@ -1,26 +1,173 @@
-# 💫 About Me:
-I'm currently studying B.Tech in Computer Science and Engineering at Ramdeobaba University.<br>I'm currently learning Machine Learning.
+<!-- ===================== HEADER ===================== -->
+<div align="center">
 
+<img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=6,11,20&height=220&section=header&text=Gaurang%20Shendre&fontSize=60&fontColor=ffffff&animation=fadeIn&fontAlignY=36&desc=CSE%20Undergrad%20%E2%80%A2%20ML%20Learner%20%E2%80%A2%20Full-Stack%20Builder&descAlignY=58&descSize=18" width="100%" alt="header"/>
 
-## 🌐 Socials:
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-%230077B5.svg?logo=linkedin&logoColor=white)](https://linkedin.com/in/Gaurang Shendre)[![email](https://img.shields.io/badge/Email-D14836?logo=gmail&logoColor=white)](mailto:gaurangshendre@gmail.com) [![LeetCode](https://img.shields.io/badge/LeetCode-%23FFA116.svg?logo=leetcode&logoColor=black)](https://leetcode.com/u/Gaurang_Shendre/)
+<a href="https://git.io/typing-svg">
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&duration=3000&pause=1000&color=00F7FF&center=true&vCenter=true&width=700&lines=Hi+%F0%9F%91%8B+I'm+Gaurang;B.Tech+CSE+%40+Ramdeobaba+University;Currently+learning+Machine+Learning+%F0%9F%A4%96;Full-Stack+%7C+AI%2FML+%7C+Cloud+%E2%98%81%EF%B8%8F;Hackathon+enthusiast+%26+problem+solver+%F0%9F%9A%80" alt="Typing SVG" />
+</a>
 
-# 💻 Tech Stack:
-![C](https://img.shields.io/badge/c-%2300599C.svg?style=for-the-badge&logo=c&logoColor=white) ![HTML5](https://img.shields.io/badge/html5-%23E34F26.svg?style=for-the-badge&logo=html5&logoColor=white) ![Java](https://img.shields.io/badge/java-%23ED8B00.svg?style=for-the-badge&logo=openjdk&logoColor=white) ![JavaScript](https://img.shields.io/badge/javascript-%23323330.svg?style=for-the-badge&logo=javascript&logoColor=%23F7DF1E) ![Python](https://img.shields.io/badge/python-3670A0?style=for-the-badge&logo=python&logoColor=ffdd54) ![AWS](https://img.shields.io/badge/AWS-%23FF9900.svg?style=for-the-badge&logo=amazon-aws&logoColor=white) ![Render](https://img.shields.io/badge/Render-%46E3B7.svg?style=for-the-badge&logo=render&logoColor=white) ![Anaconda](https://img.shields.io/badge/Anaconda-%2344A833.svg?style=for-the-badge&logo=anaconda&logoColor=white) ![FastAPI](https://img.shields.io/badge/FastAPI-005571?style=for-the-badge&logo=fastapi) ![Pydantic](https://img.shields.io/badge/Pydantic-E92063?style=for-the-badge&logo=pydantic&logoColor=white) ![NodeJS](https://img.shields.io/badge/node.js-6DA55F?style=for-the-badge&logo=node.js&logoColor=white) ![Nodemon](https://img.shields.io/badge/NODEMON-%23323330.svg?style=for-the-badge&logo=nodemon&logoColor=%BBDEAD) ![Next JS](https://img.shields.io/badge/Next-black?style=for-the-badge&logo=next.js&logoColor=white) ![Gunicorn](https://img.shields.io/badge/gunicorn-%298729.svg?style=for-the-badge&logo=gunicorn&logoColor=white) ![MongoDB](https://img.shields.io/badge/MongoDB-%234ea94b.svg?style=for-the-badge&logo=mongodb&logoColor=white) ![MySQL](https://img.shields.io/badge/mysql-4479A1.svg?style=for-the-badge&logo=mysql&logoColor=white) ![Supabase](https://img.shields.io/badge/Supabase-3ECF8E?style=for-the-badge&logo=supabase&logoColor=white) ![Canva](https://img.shields.io/badge/Canva-%2300C4CC.svg?style=for-the-badge&logo=Canva&logoColor=white) ![Figma](https://img.shields.io/badge/figma-%23F24E1E.svg?style=for-the-badge&logo=figma&logoColor=white) ![NumPy](https://img.shields.io/badge/numpy-%23013243.svg?style=for-the-badge&logo=numpy&logoColor=white) ![Pandas](https://img.shields.io/badge/pandas-%23150458.svg?style=for-the-badge&logo=pandas&logoColor=white) ![scikit-learn](https://img.shields.io/badge/scikit--learn-%23F7931E.svg?style=for-the-badge&logo=scikit-learn&logoColor=white) ![Matplotlib](https://img.shields.io/badge/Matplotlib-%23ffffff.svg?style=for-the-badge&logo=Matplotlib&logoColor=black) ![Scipy](https://img.shields.io/badge/SciPy-%230C55A5.svg?style=for-the-badge&logo=scipy&logoColor=%white) ![Plotly](https://img.shields.io/badge/Plotly-%233F4F75.svg?style=for-the-badge&logo=plotly&logoColor=white) ![Git](https://img.shields.io/badge/git-%23F05033.svg?style=for-the-badge&logo=git&logoColor=white) ![GitHub Actions](https://img.shields.io/badge/github%20actions-%232671E5.svg?style=for-the-badge&logo=githubactions&logoColor=white) ![GitHub](https://img.shields.io/badge/github-%23121011.svg?style=for-the-badge&logo=github&logoColor=white) ![Docker](https://img.shields.io/badge/docker-%230db7ed.svg?style=for-the-badge&logo=docker&logoColor=white)
+<br/>
 
-# 📊 GitHub Stats:
-![](https://github-readme-stats.shion.dev/api?username=Gaurangshendre&theme=highcontrast&hide_border=false&include_all_commits=false&count_private=false)<br/>
-![](https://streak-stats.demolab.com/?user=Gaurangshendre&theme=highcontrast&hide_border=false)<br/>
-![](https://github-readme-stats.shion.dev/api/top-langs/?username=Gaurangshendre&theme=highcontrast&hide_border=false&include_all_commits=false&count_private=false)
+<img src="https://komarev.com/ghpvc/?username=Gaurangshendre&label=Profile+Views&color=0e75b6&style=for-the-badge" alt="profile views"/>
+<img src="https://img.shields.io/github/followers/Gaurangshendre?style=for-the-badge&logo=github&color=121011" alt="followers"/>
 
-# 🧩 LeetCode Stats:
-[![LeetCode Stats](https://leetcard.jacoblin.cool/Gaurang_Shendre?theme=dark)](https://leetcode.com/u/Gaurang_Shendre/)<br/>
-[![LeetCode Heatmap](https://leetcard.jacoblin.cool/Gaurang_Shendre?theme=dark&ext=heatmap)](https://leetcode.com/u/Gaurang_Shendre/)
-
-### 🏅 LeetCode Badges:
-[![LeetCode Badges](https://leetcode-badge-showcase.vercel.app/api?username=Gaurang_Shendre&animated=true)](https://leetcode.com/u/Gaurang_Shendre/)
+</div>
 
 ---
-[![](https://komarev.com/ghpvc/?username=Gaurangshendre&icon=0&color=8)](https://visitcount.itsvg.in)
 
-<!-- Proudly created with GPRM ( https://gprm.itsvg.in ) -->
+## 💫 About Me
+
+<div align="center">
+
+| 🎓 Education | 🌱 Learning | 🏆 Activity | 📫 Reach me |
+|:---:|:---:|:---:|:---:|
+| B.Tech CSE<br/>Ramdeobaba University | Machine Learning<br/>& Applied AI | Hackathons &<br/>Academic Projects | [gaurangshendre@gmail.com](mailto:gaurangshendre@gmail.com) |
+
+</div>
+
+```python
+class Gaurang:
+    role      = "B.Tech CSE Student"
+    college   = "Ramdeobaba University"
+    focus     = ["Machine Learning", "Full-Stack Development", "Cloud"]
+    currently = "Learning ML & building things that matter"
+    fun_fact  = "I turn hackathon ideas into working prototypes ⚡"
+
+    def say_hi(self):
+        print("Thanks for stopping by — let's build something together!")
+```
+
+---
+
+## 🌐 Connect With Me
+
+<div align="center">
+
+<a href="https://linkedin.com/in/Gaurang%20Shendre"><img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/></a>
+<a href="mailto:gaurangshendre@gmail.com"><img src="https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"/></a>
+<a href="https://leetcode.com/u/Gaurang_Shendre/"><img src="https://img.shields.io/badge/LeetCode-FFA116?style=for-the-badge&logo=leetcode&logoColor=black" alt="LeetCode"/></a>
+<a href="https://github.com/Gaurangshendre"><img src="https://img.shields.io/badge/GitHub-121011?style=for-the-badge&logo=github&logoColor=white" alt="GitHub"/></a>
+
+</div>
+
+---
+
+## 💻 Tech Stack
+
+<div align="center">
+
+### Languages
+<img src="https://skillicons.dev/icons?i=c,java,python,js,html,css&theme=dark" alt="languages"/>
+
+### Frontend & Backend
+<img src="https://skillicons.dev/icons?i=nextjs,react,nodejs,express,fastapi&theme=dark" alt="web"/>
+
+### Databases & Cloud
+<img src="https://skillicons.dev/icons?i=mongodb,mysql,supabase,aws,docker&theme=dark" alt="db-cloud"/>
+
+### Data Science & ML
+<img src="https://skillicons.dev/icons?i=numpy,pandas,sklearn,matplotlib,scipy&theme=dark" alt="ml"/>
+
+### Tools & DevOps
+<img src="https://skillicons.dev/icons?i=git,github,githubactions,figma,anaconda&theme=dark" alt="tools"/>
+
+<br/>
+
+<img src="https://img.shields.io/badge/Pydantic-E92063?style=for-the-badge&logo=pydantic&logoColor=white" alt="Pydantic"/>
+<img src="https://img.shields.io/badge/Gunicorn-298729?style=for-the-badge&logo=gunicorn&logoColor=white" alt="Gunicorn"/>
+<img src="https://img.shields.io/badge/Nodemon-76D04B?style=for-the-badge&logo=nodemon&logoColor=white" alt="Nodemon"/>
+<img src="https://img.shields.io/badge/Render-46E3B7?style=for-the-badge&logo=render&logoColor=black" alt="Render"/>
+<img src="https://img.shields.io/badge/Plotly-3F4F75?style=for-the-badge&logo=plotly&logoColor=white" alt="Plotly"/>
+<img src="https://img.shields.io/badge/Canva-00C4CC?style=for-the-badge&logo=canva&logoColor=white" alt="Canva"/>
+
+</div>
+
+---
+
+## 📊 GitHub Stats
+
+<div align="center">
+
+<img height="180" src="https://github-readme-stats.vercel.app/api?username=Gaurangshendre&show_icons=true&theme=tokyonight&hide_border=true&count_private=true&include_all_commits=true&rank_icon=github" alt="stats"/>
+<img height="180" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Gaurangshendre&layout=compact&theme=tokyonight&hide_border=true&langs_count=8" alt="top langs"/>
+
+<br/>
+
+<img src="https://streak-stats.demolab.com/?user=Gaurangshendre&theme=tokyonight&hide_border=true" alt="streak"/>
+
+<br/><br/>
+
+<img src="https://github-readme-activity-graph.vercel.app/graph?username=Gaurangshendre&theme=tokyo-night&hide_border=true&area=true" width="95%" alt="activity graph"/>
+
+</div>
+
+---
+
+## 🧩 LeetCode Stats
+
+<div align="center">
+
+<a href="https://leetcode.com/u/Gaurang_Shendre/"><img src="https://leetcard.jacoblin.cool/Gaurang_Shendre?theme=dark&font=Fira%20Code&ext=heatmap" alt="LeetCode Stats"/></a>
+
+### 🏅 Badges
+
+<a href="https://leetcode.com/u/Gaurang_Shendre/"><img src="https://leetcode-badge-showcase.vercel.app/api?username=Gaurang_Shendre&animated=true" alt="LeetCode Badges"/></a>
+
+</div>
+
+---
+
+## 🐍 Contribution Snake
+
+<div align="center">
+
+<!-- Requires the workflow described at the bottom of this file -->
+<img src="https://raw.githubusercontent.com/Gaurangshendre/Gaurangshendre/output/github-contribution-grid-snake-dark.svg" alt="snake animation"/>
+
+</div>
+
+---
+
+<div align="center">
+
+### 💬 *"Learning in public, building in the open."*
+
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=16&duration=4000&pause=1000&color=A78BFA&center=true&vCenter=true&width=500&lines=Thanks+for+visiting+%E2%9D%A4%EF%B8%8F;Let's+connect+and+build+something+awesome!" alt="footer typing"/>
+
+<img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=6,11,20&height=120&section=footer" width="100%" alt="footer"/>
+
+</div>
+
+<!--
+==================== SNAKE ANIMATION SETUP ====================
+1. Your profile repo must be named exactly: Gaurangshendre/Gaurangshendre
+2. Create the file: .github/workflows/snake.yml  with:
+
+name: Generate Snake
+on:
+  schedule:
+    - cron: "0 0 * * *"
+  workflow_dispatch:
+  push:
+    branches: [main]
+permissions:
+  contents: write
+jobs:
+  generate:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: Platane/snk/svg-only@v3
+        with:
+          github_user_name: ${{ github.repository_owner }}
+          outputs: |
+            dist/github-contribution-grid-snake-dark.svg?palette=github-dark
+      - uses: crazy-max/ghaction-github-pages@v3.1.0
+        with:
+          target_branch: output
+          build_dir: dist
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+
+3. Run the workflow once from the Actions tab; the snake image will then appear.
+-->
