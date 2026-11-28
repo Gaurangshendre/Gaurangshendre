@@ -67,7 +67,7 @@ class Gaurang:
 <img src="https://skillicons.dev/icons?i=mongodb,mysql,supabase,aws,docker&theme=dark" alt="db-cloud"/>
 
 ### Data Science & ML
-<img src="https://skillicons.dev/icons?i=sklearn,pytorch,tensorflow&theme=dark" alt="ml"/>
+<img src="https://skillicons.dev/icons?i=numpy,pandas,sklearn,matplotlib,scipy,pytorch,tensorflow&theme=dark" alt="ml"/>
 <br/>
 <img src="https://img.shields.io/badge/Keras-D00000?style=for-the-badge&logo=keras&logoColor=white" alt="Keras"/>
 
